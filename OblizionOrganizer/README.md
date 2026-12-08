@@ -1,4 +1,4 @@
-﻿# Oblizion Organizer (v1.0)
+<img width="605" height="706" alt="image" src="https://github.com/user-attachments/assets/48059578-c6e9-4fee-960d-28b8122e637a" />﻿# Oblizion Organizer (v1.0)
 
 A lightweight, safety-first Windows desktop utility for automatically organizing files into folders based on customizable rules.
 
@@ -22,3 +22,6 @@ Go to the **[Releases](../../releases)** page and download `OblizionOrganizer.ex
 2. Clone the repository and run:
    ```bash
    dotnet build -c Release
+
+## License
+This project (v1.0) is licensed under the [GNU General Public License v3.0](LICENSE).
