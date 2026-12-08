@@ -1,4 +1,4 @@
-<img width="605" height="706" alt="image" src="https://github.com/user-attachments/assets/48059578-c6e9-4fee-960d-28b8122e637a" />﻿# Oblizion Organizer (v1.0)
+﻿# Oblizion Organizer (v1.0)
 
 A lightweight, safety-first Windows desktop utility for automatically organizing files into folders based on customizable rules.
 
